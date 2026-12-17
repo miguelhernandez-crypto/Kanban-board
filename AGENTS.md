@@ -10,7 +10,7 @@ Optional features ON HOLD: WIP limits, comments, activity logs and real-time sub
 
 Email verification and SMTP are not professor requirements and are excluded. Keep Confirm email OFF; do not add email-delivery dependencies or require verified email for board membership. Registration/login and database authorization remain mandatory.
 
-Deferred student design request: after completing mandatory functionality, make columns taller, fit the board to the viewport and adjust sizing/background. Preserve horizontal/mobile usability. Do not prioritize visual polish over the required features.
+The student withdrew the additional taller-column, viewport-sizing and background changes on December 16. Do not implement that optional design work. Preserve the existing responsive interface.
 
 ## Stack and schema
 
